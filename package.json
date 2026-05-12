@@ -1,0 +1,15 @@
+{
+  "name": "lab-pokemon",
+  "type": "module",
+  "scripts": {
+    "start": "vite-node main.ts",
+    "test": "vitest run",
+    "report": "vite-node generate-report.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0",
+    "vite-node": "^1.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
